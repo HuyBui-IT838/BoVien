@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --color-brand: #b91c1c;
+  --color-brand-dark: #8f1414;
+  --color-brand-soft: #fef2f2;
+  --color-gold: #c27803;
+  --color-cream: #fffdf9;
+  --color-sand: #f7f1e7;
+  --color-ink: #1f1814;
+  --color-muted: #66584f;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+  }
+}
+
+/* Họa tiết chấm mờ nhẹ tạo chiều sâu ấm cho khung ảnh mẫu */
+.placeholder-pattern {
+  background-color: #f3e9db;
+  background-image: radial-gradient(rgba(143, 20, 20, 0.12) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.placeholder-pattern-dark {
+  background-color: #2f1f1a;
+  background-image: radial-gradient(rgba(245, 198, 122, 0.14) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
